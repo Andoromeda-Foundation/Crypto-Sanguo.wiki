@@ -10,6 +10,7 @@ Welcome to the Crypto-Sanguo wiki!
 
 1. 在[issues](https://github.com/lychees/Crypto-Sanguo/issues)里找想做的事，或者自己创建新issue
 1. fork到自己的repo，进行开发
+2. 建议使用 http://marionebl.github.io/commitlint 书写commit messages （遵循`@commitlint/config-conventional`规范）
 1. 提交Pull request到`testing`分支
 1. CI通过后，会有Collaborators来review和merge
 1. Merge后，你的代码会在测试环境 https://test.cryptosanguo.pro 立刻生效
